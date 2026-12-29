@@ -1,0 +1,49 @@
+============================================================
+LOKALE POLITIE - DIGITAAL ONDERZOEK
+UITREKSEL LAPTOPGEGEVENS
+============================================================
+
+Toestel van:     Bart
+Type gegevens:   Browsergeschiedenis en Spotify-geschiedenis
+Periode:         14/12/2026 - 23/12/2026
+Selectie:        Items gemarkeerd als "opvallend"
+
+------------------------------------------------------------
+DEEL 1: BROWSERGESCHIEDENIS (zoekopdrachten)
+------------------------------------------------------------
+
+dinsdag 22 december 2026
+
+  20:14   romantisch kerstcadeau lief
+  20:31   kalkoen vullen recept 2 personen
+  23:52   dafalgan gevaarlijk
+  23:55   welke dosis dafalgan is dodelijk       <-- OPVALLEND
+  23:58   dodelijke dosis dafalgan volwassene    <-- OPVALLEND
+
+woensdag 23 december 2026
+
+  00:03   browsergeschiedenis wissen hoe         <-- OPVALLEND
+
+Opmerking onderzoeker:
+De browsergeschiedenis werd niet gewist.
+
+------------------------------------------------------------
+DEEL 2: SPOTIFY-GESCHIEDENIS (meest beluisterd)
+------------------------------------------------------------
+
+  1.  "Wish You Were Gone"
+      Slone
+      Aantal keer beluisterd:  47
+
+  2.  "Where the Wild Roses Grow"
+      Nick Cave & The Bad Seeds (met Kylie Minogue)
+      Aantal keer beluisterd:  39
+
+Opmerking onderzoeker:
+In het tweede nummer vermoordt Nick Cave zijn geliefde.
+Betrokkene verklaarde nochtans aan iedereen "stapelverliefd"
+te zijn. De muziekkeuze doet vragen rijzen.
+
+============================================================
+EINDE UITREKSEL
+============================================================
